@@ -1,4 +1,4 @@
-# Building an eval
+# Building an eval with Mohamed
 
 **Important: Please note that we are currently not accepting Evals with custom code!** While we ask you to not submit such evals at the moment, you can still submit modelgraded evals with custom modelgraded YAML files.
 
